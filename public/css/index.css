@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: #0a0a0a;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+.header {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #00aaff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    width: 100%;
+    background: linear-gradient(90deg, #0044cc, #00aaff);
+    padding: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 170, 255, 0.3);
+}
+.order-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1400px;
+    padding: 20px;
+}
+.order-card {
+    background: linear-gradient(145deg, #1a1a2e, #16213e);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 170, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0, 170, 255, 0.3);
+}
+.order-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 170, 255, 0.5);
+}
+.order-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #00aaff;
+    text-transform: uppercase;
+}
+.order-card p {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+    color: #d0d0d0;
+}
+.order-card button {
+    background: linear-gradient(90deg, #00aaff, #0044cc);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin: 5px;
+}
+.order-card button:hover {
+    background: linear-gradient(90deg, #0080cc, #002288);
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    .order-container {
+        grid-template-columns: 1fr;
+    }
+}
